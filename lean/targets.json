@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-074929-1602-FiniteLatticeNotRepresentableAsASubgroupInterval",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "01c95d35d250f9429177e4f99cec6c26e975b1a65033cd961b9294d508f5d508",
+      "source": {
+        "revision": "f78f3272ec3443154a6271f354e2f544de4ad8eb",
+        "path": "README.md",
+        "sha256": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c",
+        "authors": [
+          "williamdemeo (entry contributor)"
+        ],
+        "locator": "Open Problem Garden, node 37302, Conjecture",
+        "prior_credit": "The Open Problem Garden entry posted by williamdemeo has a blank author field. It conjectures a negative answer to the universal question recorded under P. P. Pálfy in the Kourovka Notebook, Problem 15.73. Taking the upper endpoint as the ambient group gives the upper-interval formulation there. OpenAI’s September 2026 manuscript claims this exact result in Theorem 1.2. Its linked Lean formalization verifies the companion colored-graph characterization. Independent discussion identifies chain rigidity as an unverified dependency of the subgroup-interval proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists a nonempty finite lattice $L$ such that no interval $[H,K]$ in the subgroup lattice of any finite group is order-isomorphic to $L$.",
+          "title": "A finite lattice with no representation as a subgroup interval",
+          "value": "By the Pálfy–Pudlák equivalence, a counterexample to universal interval representation would settle the finite lattice representation problem."
+        },
+        "zh": {
+          "statement": "存在一个非空有限格 $L$，使得任何有限群的子群格中都没有与 $L$ 序同构的区间 $[H,K]$。",
+          "title": "不能表示为有限群子群格区间的有限格",
+          "value": "由 Pálfy 和 Pudlák 的等价定理，只要存在一个无法表示成这类区间的有限格，就能否定有限格表示问题中的全称命题。"
+        }
+      }
+    }
+  }
 }

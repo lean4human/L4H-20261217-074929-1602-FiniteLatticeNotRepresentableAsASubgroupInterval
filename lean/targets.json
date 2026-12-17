@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "01c95d35d250f9429177e4f99cec6c26e975b1a65033cd961b9294d508f5d508",
-      "source": {
-        "revision": "f78f3272ec3443154a6271f354e2f544de4ad8eb",
-        "path": "README.md",
-        "sha256": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c",
-        "authors": [
-          "williamdemeo (entry contributor)"
-        ],
-        "locator": "Open Problem Garden, node 37302, Conjecture",
-        "prior_credit": "The Open Problem Garden entry posted by williamdemeo has a blank author field. It conjectures a negative answer to the universal question recorded under P. P. Pálfy in the Kourovka Notebook, Problem 15.73. Taking the upper endpoint as the ambient group gives the upper-interval formulation there. OpenAI’s September 2026 manuscript claims this exact result in Theorem 1.2. Its linked Lean formalization verifies the companion colored-graph characterization. Independent discussion identifies chain rigidity as an unverified dependency of the subgroup-interval proof."
-      },
       "reading": {
         "en": {
           "statement": "There exists a nonempty finite lattice $L$ such that no interval $[H,K]$ in the subgroup lattice of any finite group is order-isomorphic to $L$.",
@@ -35,7 +23,43 @@
           "title": "不能表示为有限群子群格区间的有限格",
           "value": "由 Pálfy 和 Pudlák 的等价定理，只要存在一个无法表示成这类区间的有限格，就能否定有限格表示问题中的全称命题。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Equal endpoints give a singleton interval. An empty type is not a permissible witness. No normality or properness is required.",
+        "correspondence": {
+          "conclusion": "There exists a nonempty finite lattice $L$ such that no interval $[H,K]$ in the subgroup lattice of any finite group is order-isomorphic to $L$.",
+          "correspondence": "Fix a nonempty finite lattice. A representation on [H,K] gives one above H in the finite group K by restricting each intermediate subgroup to K. Inclusion back into G is the inverse and both maps preserve order. An upper interval in G already has the form [H,G]. Thus failure for one lattice in all finite groups negates precisely the universal statement in Kourovka 15.73. Theorem 1.2 in the later manuscript claims the exact upper-interval statement.",
+          "definitions": "Order is inclusion. The subgroups between H and K in G are exactly the subgroups of K containing H, with inclusion unchanged. Conversely, setting K equal to G realizes every upper interval. An order isomorphism preserves meets and joins.",
+          "hypotheses": "For a finite group $G$ and subgroups $H\\le K\\le G$, the interval $[H,K]$ consists of all subgroups $J$ satisfying $H\\le J\\le K$, ordered by inclusion. The endpoints may coincide.",
+          "reviewer": "site-review-qirwSo_TUijqGd0B-jcJN-cQdH_1ziYkyjRvcNeoQFE",
+          "scope": "The same lattice must fail to have a representation for every finite group and every pair of endpoints.",
+          "source_statement": "There exists a finite lattice that is not an interval in the subgroup lattice of a finite group."
+        },
+        "dependencies": "Mathlib finite types, lattices, subgroups, closed order intervals and order isomorphisms.",
+        "domains": "Nonempty finite lattices, finite groups and pairs of comparable subgroups.",
+        "evidence": {
+          "audit_sha256": "b5c3d7ee7fe5d0d319f5902f46e2d18bdbf091ad5fae2b6094fedcae2bf38d6d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "548067f269f5c72ccd89af8db686bf31150c67fe55bdea41e48786a511aa7a4e"
+        },
+        "nonvacuity": "A trivial group and its only subgroup realize the singleton lattice.",
+        "preparer": "site-publication-f78f3272ec3443154a6271f354e2f544de4ad8eb",
+        "reviewer": "site-review-qirwSo_TUijqGd0B-jcJN-cQdH_1ziYkyjRvcNeoQFE",
+        "source_sha256": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c",
+        "target_digest": "01c95d35d250f9429177e4f99cec6c26e975b1a65033cd961b9294d508f5d508"
+      },
+      "source": {
+        "authors": [
+          "williamdemeo (entry contributor)"
+        ],
+        "locator": "Open Problem Garden, node 37302, Conjecture",
+        "path": "README.md",
+        "prior_credit": "The Open Problem Garden entry posted by williamdemeo has a blank author field. It conjectures a negative answer to the universal question recorded under P. P. Pálfy in the Kourovka Notebook, Problem 15.73. Taking the upper endpoint as the ambient group gives the upper-interval formulation there. OpenAI’s September 2026 manuscript claims this exact result in Theorem 1.2. Its linked Lean formalization verifies the companion colored-graph characterization. Independent discussion identifies chain rigidity as an unverified dependency of the subgroup-interval proof.",
+        "revision": "f78f3272ec3443154a6271f354e2f544de4ad8eb",
+        "sha256": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c"
+      },
+      "state": "ready",
+      "target_digest": "01c95d35d250f9429177e4f99cec6c26e975b1a65033cd961b9294d508f5d508"
     }
   }
 }

@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "There exists a finite lattice",
+      "id": "lattice",
+      "lean_fragment": "∃ (L : Type) (_ : Lattice L) (_ : Finite L) (_ : Nonempty L)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "that is not an interval",
+      "id": "negative",
+      "lean_fragment": "¬ ∃ (G : Type)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the subgroup lattice of a finite group",
+      "id": "finitegroup",
+      "lean_fragment": "(_ : Group G) (_ : Finite G) (H K : Subgroup G)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "an interval in the subgroup lattice",
+      "id": "interval",
+      "lean_fragment": "H ≤ K ∧ Nonempty (L ≃o Set.Icc H K)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-f78f3272ec3443154a6271f354e2f544de4ad8eb",
+  "reading": {
+    "en": {
+      "contribution": "By the Pálfy–Pudlák equivalence, a counterexample to universal interval representation would settle the finite lattice representation problem.",
+      "credit": "The Open Problem Garden entry posted by williamdemeo has a blank author field. It conjectures a negative answer to the universal question recorded under P. P. Pálfy in the Kourovka Notebook, Problem 15.73. Taking the upper endpoint as the ambient group gives the upper-interval formulation there. OpenAI’s September 2026 manuscript claims this exact result in Theorem 1.2. Its linked Lean formalization verifies the companion colored-graph characterization. Independent discussion identifies chain rigidity as an unverified dependency of the subgroup-interval proof.",
+      "motivation": "An embedding can omit subgroups between its endpoints. An interval representation must account for every one of them.",
+      "statement": "There exists a nonempty finite lattice $L$ such that no interval $[H,K]$ in the subgroup lattice of any finite group is order-isomorphic to $L$.",
+      "title": "A finite lattice with no representation as a subgroup interval"
+    },
+    "zh": {
+      "contribution": "由 Pálfy 和 Pudlák 的等价定理，只要存在一个无法表示成这类区间的有限格，就能否定有限格表示问题中的全称命题。",
+      "credit": "Open Problem Garden 此条由 williamdemeo 发布，作者栏留空。《考罗夫卡笔记》第 15.73 题署名 P. P. Pálfy，问每个有限格是否都能如此表示。本条猜想答案为否。取区间上端点为环境群，即得到笔记中的上区间表述。 OpenAI 于 2026 年 9 月发布的预印本在定理 1.2 中给出这一命题的书面证明主张。其关联的 Lean 形式化验证了配套论文的着色图刻画。独立讨论指出，子群区间证明所依赖的链刚性定理仍有待核验。",
+      "motivation": "格嵌入可以漏掉端点之间的子群。若表示为区间，就必须包含端点之间的每一个子群。",
+      "statement": "存在一个非空有限格 $L$，使得任何有限群的子群格中都没有与 $L$ 序同构的区间 $[H,K]$。",
+      "title": "不能表示为有限群子群格区间的有限格"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-074929-1602-FiniteLatticeNotRepresentableAsASubgroupInterval",
+  "review_scope": {
+    "boundary_cases": "Equal endpoints give a singleton interval. An empty type is not a permissible witness. No normality or properness is required.",
+    "correspondence": {
+      "conclusion": "There exists a nonempty finite lattice $L$ such that no interval $[H,K]$ in the subgroup lattice of any finite group is order-isomorphic to $L$.",
+      "correspondence": "Fix a nonempty finite lattice. A representation on [H,K] gives one above H in the finite group K by restricting each intermediate subgroup to K. Inclusion back into G is the inverse and both maps preserve order. An upper interval in G already has the form [H,G]. Thus failure for one lattice in all finite groups negates precisely the universal statement in Kourovka 15.73. Theorem 1.2 in the later manuscript claims the exact upper-interval statement.",
+      "definitions": "Order is inclusion. The subgroups between H and K in G are exactly the subgroups of K containing H, with inclusion unchanged. Conversely, setting K equal to G realizes every upper interval. An order isomorphism preserves meets and joins.",
+      "hypotheses": "For a finite group $G$ and subgroups $H\\le K\\le G$, the interval $[H,K]$ consists of all subgroups $J$ satisfying $H\\le J\\le K$, ordered by inclusion. The endpoints may coincide.",
+      "reviewer": "site-review-qirwSo_TUijqGd0B-jcJN-cQdH_1ziYkyjRvcNeoQFE",
+      "scope": "The same lattice must fail to have a representation for every finite group and every pair of endpoints.",
+      "source_statement": "There exists a finite lattice that is not an interval in the subgroup lattice of a finite group."
+    },
+    "dependencies": "Mathlib finite types, lattices, subgroups, closed order intervals and order isomorphisms.",
+    "domains": "Nonempty finite lattices, finite groups and pairs of comparable subgroups.",
+    "nonvacuity": "A trivial group and its only subgroup realize the singleton lattice.",
+    "preparer": "site-publication-f78f3272ec3443154a6271f354e2f544de4ad8eb",
+    "reviewer": "site-review-qirwSo_TUijqGd0B-jcJN-cQdH_1ziYkyjRvcNeoQFE",
+    "source_sha256": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c",
+    "target_digest": "01c95d35d250f9429177e4f99cec6c26e975b1a65033cd961b9294d508f5d508"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "williamdemeo (entry contributor)"
+    ],
+    "locator": "Open Problem Garden, node 37302, Conjecture",
+    "path": "README.md",
+    "prior_credit": "The Open Problem Garden entry posted by williamdemeo has a blank author field. It conjectures a negative answer to the universal question recorded under P. P. Pálfy in the Kourovka Notebook, Problem 15.73. Taking the upper endpoint as the ambient group gives the upper-interval formulation there. OpenAI’s September 2026 manuscript claims this exact result in Theorem 1.2. Its linked Lean formalization verifies the companion colored-graph characterization. Independent discussion identifies chain rigidity as an unverified dependency of the subgroup-interval proof.",
+    "revision": "f78f3272ec3443154a6271f354e2f544de4ad8eb",
+    "sha256": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c"
+  },
+  "source_digest": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c",
+  "sources": {
+    "README.md": {
+      "sha256": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.Group.Subgroup.Lattice\nimport Mathlib.Basic.Finite.Defs\nimport Mathlib.Order.Interval.Set.Defs\nimport Mathlib.Order.Hom.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∃ (L : Type) (_ : Lattice L) (_ : Finite L) (_ : Nonempty L),\n    ¬ ∃ (G : Type) (_ : Group G) (_ : Finite G) (H K : Subgroup G),\n      H ≤ K ∧ Nonempty (L ≃o Set.Icc H K)",
+    "state": "preparing",
+    "target_digest": "01c95d35d250f9429177e4f99cec6c26e975b1a65033cd961b9294d508f5d508"
+  },
+  "target_id": "proposition"
+}

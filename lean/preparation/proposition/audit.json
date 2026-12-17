@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "排除空类型，避免利用空载体平凡成立。",
+      "clause": "lattice",
+      "conclusion": "结论是存在一个不能作这种表示的有限格。",
+      "definitions": "格带有上下确界运算，载体有限且非空。",
+      "dependencies": "采用有限类型和非空实例表达通常的格。",
+      "hypotheses": "没有对这个格另加分配律或模律。",
+      "nonvacuity": "单点格有平凡群表示，不能充当反例。",
+      "quantifiers": "存在量词选择同一个有限格再排除所有表示。",
+      "scope_and_credit": "猜想文本对应首句，发布者与作者栏区分。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "即使上下端点相同也属于待排除情形。",
+      "clause": "negative",
+      "conclusion": "同一个格对每个有限群都无区间表示。",
+      "definitions": "否定一个带端点与序同构见证的合取。",
+      "dependencies": "不依赖额外的有限代数等价假设来定义否定。",
+      "hypotheses": "否定覆盖所有有限群且不固定具体的群阶。",
+      "nonvacuity": "若已给表示则可直接与否定的存在式矛盾。",
+      "quantifiers": "否定在群的存在量词外，作用于整个表示。",
+      "scope_and_credit": "后续预印本的定理一之二涉及相同否定。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "平凡群也包含在允许的有限群范围内。",
+      "clause": "finitegroup",
+      "conclusion": "要求排除任何有限群内的相应子群区间。",
+      "definitions": "子群使用同一个群的乘法与包含偏序。",
+      "dependencies": "有限群的子群仍是有限群，可换环境群。",
+      "hypotheses": "不限制群交换或端点子群满足正规性。",
+      "nonvacuity": "取平凡群时唯一的子群给出单点区间。",
+      "quantifiers": "依次选择有限群结构和其中的两个子群。",
+      "scope_and_credit": "与正文关于有限群的限定逐字对应。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "端点相等时区间恰有一点，非空条件相符。",
+      "clause": "interval",
+      "conclusion": "序同构保持上确界与下确界，足以表达格同构。",
+      "definitions": "闭区间按包含排序，序同构双向保序。",
+      "dependencies": "子群限制到上端点再沿包含映射送回可互逆。",
+      "hypotheses": "下端小于等于上端，允许端点相等。",
+      "nonvacuity": "下端点属于区间，因此不存在空区间歧义。",
+      "quantifiers": "对选好的两个端点要求存在一个序同构。",
+      "scope_and_credit": "原文的区间用语与这一形式化定义相符。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "548067f269f5c72ccd89af8db686bf31150c67fe55bdea41e48786a511aa7a4e",
+  "repository": "lean4human/L4H-20261217-074929-1602-FiniteLatticeNotRepresentableAsASubgroupInterval",
+  "reviewer_operation": "site-review-qirwSo_TUijqGd0B-jcJN-cQdH_1ziYkyjRvcNeoQFE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "首句指定同一个非空有限格，排除每一个有限群内可比子群之间的整个闭区间。序同构要求全部中间子群都在像中，等端点也包含在内。本轮已明确引用后续书面论证并限定其形式化范围，相关意义另列为全称等价的逻辑推论。",
+  "source_digest": "744681b7684f3ce75a3eed185e7f1caf2f896f4c0b9a2a43482a6b8a27ce955c",
+  "target_id": "proposition"
+}
